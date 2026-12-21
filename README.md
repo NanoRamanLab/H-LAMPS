@@ -135,3 +135,6 @@ The software automatically levels any discrepancies in spectra length (discardin
 Once processed, the updated, trimmed average spectrum is immediately displayed on the matplotlib plot, alongside a gray dashed vertical line marking the Fixed Value position to help visually confirm the chosen peak.
 
 If the user is satisfied with the result, clicking Save Trim exports the new data. HLAMPS will save the trimmed average spectrum as a new .txt file (suffixed appropriately, e.g., _avgstrimspectra.txt) directly in the original map directory. The processing is logged in the Session Log, confirming the parameters used and the successful save.
+
+
+Co-authored-by: CelinaStefoni <stefonicelina@gmail.com>, LeandroBenavides <leobena08@gmail.com>, sebastianzangoni <sebastian.zangoni@gmail.com>
